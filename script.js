@@ -9,6 +9,13 @@ const buttonValues = [
 const rightSymbols = ["÷", "x", "-", "+", "="];
 const topSymbols = ["AC", "+/-", "%"];
 
+const display = document.getElementById("display");
+
+let A = 0;
+let operator = null;
+let B = null;
+
+
 for(let i = 0; i < buttonValues.length; i++){
     // <button>AC</button>
     let value = buttonValues[i];
@@ -27,6 +34,28 @@ for(let i = 0; i < buttonValues.length; i++){
         button.style.backgroundColor = "#D4D4D2"
         button.style.color = "#1c1c1c"
     }
+
+    button.addEventListener("click", function() {
+        if(rightSymbols.includes(value)){
+
+        }
+        else if(topSymbols.includes(value)){
+
+        }
+        else{
+            if(value == "."){
+                if(!display.value.includes(value)){
+                    display.value += value;
+                }
+            }
+            else if(value == "0"){
+                display.value = value;
+            }
+            else{
+                display.value += value;
+            }
+        }
+    });
 
     // add buttons to calculator
     document.getElementById("buttons").appendChild(button);
