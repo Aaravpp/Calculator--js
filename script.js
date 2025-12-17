@@ -9,3 +9,10 @@ const buttonValues = [
 const rightSymbols = ["÷", "x", "-", "+"];
 const topSymbols = ["AC", "+/-", "%"];
 
+for(let i = 0; i < buttonValues.length; i++){
+    let value = buttonValues[i];
+    let button = document.createElement("button");
+    button.innerText = value;
+
+    document.getElementById("buttons").appendChild(button);
+}
