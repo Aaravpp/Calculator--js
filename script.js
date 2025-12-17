@@ -40,6 +40,21 @@ for(let i = 0; i < buttonValues.length; i++){
 
         }
         else if(topSymbols.includes(value)){
+            if(value == "AC"){
+            }
+            else if(value == "+/-"){
+                if(display.value != "" && display.value != "0"){
+                    if(display.value[0] == "-"){
+                        display.value = display.value.slice(1);
+                    }
+                    else{
+                        display.value = "-" + display.value;
+                    }
+                }
+            }
+            else if(value == "%"){
+                display.value = Number(display.value) / 100;
+            }
 
         }
         else{
