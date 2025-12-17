@@ -1,0 +1,18 @@
+#buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 8px;
+}
+
+#buttons button{
+    background: #505050;
+    color: white;
+    border: none;
+    font-size: 36px;
+    text-align: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+
+}
